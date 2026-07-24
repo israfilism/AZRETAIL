@@ -171,9 +171,3 @@ Milyardlıq cədvəllərdə fərqli node-lar arasında data yerdəyişməsi (**N
 ## 4. AQE
 Adaptive Query Execution (AQE): Spark 3+ ilə gələn AQE mütləq aktiv edilməlidir (spark.sql.adaptive.enabled=true). AQE runtime zamanı işin gedişatına baxaraq çox kiçik qalmış partisiyaları avtomatik birləşdirir və ya həddindən artıq böyük (skewed) partisiyaları dinamik olaraq parçalayır.
 
----
-
-## 📝 Yekun Qeyd
-Əslində plana bir dənə CI/CD mexanizmi əlavə etmək istəyirdim: Airflow DAG-ları hər dəfə işə düşməmişdən qabaq GitHub-dan ən son dbt modellərini, skriptləri və .py fayllarını avtomatik pull eləsin, sistem həmişə yeni qalsın. Sadəcə vaxt darlığından çatdıra bilmədim.
-
-Hələlik mənzərə budur. Bəzi texniki detallar yaddan çıxmış ola bilər, amma əsas yanaşma və arxitektura tam olaraq budur. Daha çox vaxt sərf edib daha mükəmməl etmək olar)
